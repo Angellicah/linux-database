@@ -1,4 +1,4 @@
-# Linux-database
+# Linux-Database
 Linux, PostgreSQL, Data Engineering Project
 
 OVERVIEW
